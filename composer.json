@@ -4,6 +4,12 @@
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^3.1"
+		"yoast/phpunit-polyfills": "^3.1",
+		"phpunit/phpunit": "^9.6"
+	},
+	"config": {
+		"platform": {
+			"php": "8.1.0"
+		}
 	}
 }

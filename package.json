@@ -32,8 +32,8 @@
 		"wp-int": "npm install @wordpress/scripts --save-dev --save-exact @wordpress/scripts"
 	},
 	"devDependencies": {
-		"@wordpress/env": "^10.39.0",
-		"@wordpress/scripts": "^30.27.0"
+		"@wordpress/env": "^12.3.0",
+		"@wordpress/scripts": "^37.3.0"
 	},
 	"dependencies": {
 		"@wordpress/element": "^6.46.0",

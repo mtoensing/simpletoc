@@ -482,11 +482,11 @@ export default function Edit( { attributes, setAttributes } ) {
 									? __(
 											'Enabled globally in SimpleTOC settings.',
 											'simpletoc'
-									  )
+										)
 									: __(
 											'Underlines the current section link while scrolling in supported browsers. Other browsers show the normal table of contents.',
 											'simpletoc'
-									  )
+										)
 							}
 							checked={
 								scrollSpyEnabled || attributes.scroll_spy
@@ -509,7 +509,7 @@ export default function Edit( { attributes, setAttributes } ) {
 									: __(
 											'Adds the following CSS to the HTML element: "scroll-behavior: smooth;"',
 											'simpletoc'
-									  )
+										)
 							}
 							checked={ smoothEnabled || attributes.add_smooth }
 							disabled={ smoothEnabled }
@@ -529,7 +529,7 @@ export default function Edit( { attributes, setAttributes } ) {
 									: __(
 											'Adds the permalink url to the fragment.',
 											'simpletoc'
-									  )
+										)
 							}
 							checked={
 								absoluteUrlsEnabled ||
@@ -552,11 +552,11 @@ export default function Edit( { attributes, setAttributes } ) {
 									? __(
 											'Disabled globally in SimpleTOC settings.',
 											'simpletoc'
-									  )
+										)
 									: __(
 											'Automatic updating of the table of contents.',
 											'simpletoc'
-									  )
+										)
 							}
 							checked={
 								autoupdateOption && attributes.autoupdate

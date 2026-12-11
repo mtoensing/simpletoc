@@ -10,11 +10,11 @@ module.exports = ( api ) => {
 							targets: {
 								node: 'current',
 							},
-					  }
+						}
 					: {
 							bugfixes: true,
 							modules: false,
-					  },
+						},
 			],
 		],
 		plugins: [

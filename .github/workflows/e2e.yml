@@ -50,8 +50,8 @@ jobs:
         include:
           - wordpress: '6.2'
             core: 'WordPress/WordPress#6.2'
-          - wordpress: '7.1'
-            core: 'WordPress/WordPress#7.1'
+          - wordpress: '7.2'
+            core: 'WordPress/WordPress#7.2'
     env:
       # Keep wp-env state fresh: its configuration cache outlives Docker databases.
       WP_ENV_HOME: ${{ github.workspace }}/.wp-env-cache
@@ -65,7 +65,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 24
           cache: 'npm'
           cache-dependency-path: package-lock.json
 
@@ -74,7 +74,7 @@ jobs:
         uses: actions/cache@v5
         with:
           path: node_modules
-          key: ${{ runner.os }}-node-20-modules-${{ hashFiles('package-lock.json') }}
+          key: ${{ runner.os }}-node-24-modules-${{ hashFiles('package-lock.json') }}
 
       - name: Restore Playwright browsers
         uses: actions/cache@v5
