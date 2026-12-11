@@ -39,5 +39,13 @@
 		"@wordpress/element": "^6.46.0",
 		"@wordpress/i18n": "^6.16.0",
 		"@wordpress/server-side-render": "^6.19.0"
+	},
+	"overrides": {
+		"@php-wasm/node": {
+			"ws": "^8.23.2"
+		},
+		"@php-wasm/xdebug-bridge": {
+			"ws": "^8.23.2"
+		}
 	}
 }
