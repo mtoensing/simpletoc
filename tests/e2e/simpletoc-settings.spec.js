@@ -1,4 +1,4 @@
-const { test, expect } = require( '@wordpress/e2e-test-utils-playwright' );
+const { test, expect } = require( './fixtures' );
 
 const settingsPath = '/wp-admin/options-general.php?page=simpletoc';
 const optionNames = [

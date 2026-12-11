@@ -1,4 +1,4 @@
-const { test, expect } = require( '@wordpress/e2e-test-utils-playwright' );
+const { test, expect } = require( './fixtures' );
 
 const postContent = `<!-- wp:simpletoc/toc {"no_title":true} /-->
 
