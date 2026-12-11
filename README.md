@@ -2,7 +2,7 @@
 **Contributors:** [MarcDK](https://profiles.wordpress.org/MarcDK/)  
 **Tags:** TOC, Table of Contents, Block, Accessibility, Table  
 **Requires at least:** 6.2  
-**Tested up to:** 7.1  
+**Tested up to:** 7.2  
 **Stable tag:** 7.4.3  
 **Requires PHP:** 7.3  
 **License:** GPLv2 or later  
