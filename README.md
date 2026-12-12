@@ -3,7 +3,7 @@
 **Tags:** TOC, Table of Contents, Block, Accessibility, Table  
 **Requires at least:** 6.2  
 **Tested up to:** 7.2  
-**Stable tag:** 7.4.3  
+**Stable tag:** 7.4.4  
 **Requires PHP:** 7.3  
 **License:** GPLv2 or later  
 **License URI:** http://www.gnu.org/licenses/gpl-2.0.html  
@@ -81,6 +81,11 @@ Hidden TOCs use native `<details>` and `<summary>` semantics without extra ARIA 
 SimpleTOC is open-source and developed on [GitHub Pages](https://github.com/mtoensing/SimpleTOC). If you find a bug or have an idea for a feature please feel free to contribute and create a pull request. 
 
 ## Changelog ##
+
+### 7.4.4 ###
+* Tested with WordPress 7.2.
+* Updated the build tooling and rebuilt the editor assets.
+* Updated the browser test setup to cover WordPress 6.2 and 7.2.
 
 ### 7.4.3 ###
 * Fixed: Navigation landmarks use the custom table of contents title as their accessible label. Fixes issue #93.
